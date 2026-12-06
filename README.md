@@ -1,7 +1,7 @@
 lib-1910-1919-article
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-04 04:08:27
+2026-12-06 03:17:13
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
@@ -16,6 +16,15 @@ Ivan Jacob Agaloos Pesigan
 
 <div id="refs" class="references csl-bib-body hanging-indent"
 data-entry-spacing="0" data-line-spacing="2">
+
+<div id="ref-Fisher-1915" class="csl-entry">
+
+Fisher, R. A. (1915). Frequency distribution of the values of the
+correlation coefficient in samples from an indefinitely large
+population. *Biometrika*, *10*(4), 507.
+<https://doi.org/10.2307/2331838>
+
+</div>
 
 <div id="ref-Wright-1918" class="csl-entry">
 
