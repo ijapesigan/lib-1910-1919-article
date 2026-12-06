@@ -4,7 +4,7 @@
     "href": "index.html",
     "title": "lib-1910-1919-article",
     "section": "",
-    "text": "Wright, S. (1918). On the nature of size factors. Genetics,\n3(4), 367–374. https://doi.org/10.1093/genetics/3.4.367",
+    "text": "Fisher, R. A. (1915). Frequency distribution of the values of the\ncorrelation coefficient in samples from an indefinitely large\npopulation. Biometrika, 10(4), 507. https://doi.org/10.2307/2331838\n\n\nWright, S. (1918). On the nature of size factors. Genetics,\n3(4), 367–374. https://doi.org/10.1093/genetics/3.4.367",
     "crumbs": [
       "<span class='chapter-number'>1</span>  <span class='chapter-title'>References</span>"
     ]
@@ -14,7 +14,7 @@
     "href": ".setup/quarto/tags/tags.html",
     "title": "Library Tags",
     "section": "",
-    "text": "key\nannotation\nkeywords\n\n\n\n\nWright-1918\nNA\nNA",
+    "text": "key\nannotation\nkeywords\n\n\n\n\nFisher-1915\ncorrelation, correlation-fisher-z\nNA\n\n\nWright-1918\nNA\nNA",
     "crumbs": [
       "<span class='chapter-number'>2</span>  <span class='chapter-title'>Library Tags</span>"
     ]
